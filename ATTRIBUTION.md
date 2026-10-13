@@ -5,7 +5,7 @@ This portfolio includes coursework completed by Irene Alex Ramos for educational
 ## Course and Tutorial Materials
 
 - The Chihuahua vs. Muffin workshop materials and example image dataset are based on the public [`patitimoner/workshop-chihuahua-vs-muffin`](https://github.com/patitimoner/workshop-chihuahua-vs-muffin) repository. The related portfolio notebooks preserve the original acknowledgments.
-- Instructor-provided ITAI 1378 lab notebooks supplied the learning structure for image processing, classical machine learning, detection, and segmentation exercises.
+- Instructor-provided ITAI 1378 lab notebooks supplied the learning structure for image processing, classical machine learning, detection, segmentation, and vision-language model exercises. Lab 08 credits Patricia McManus as the template author and Claude (Anthropic) as collaborator in the original notebook.
 - The image-processing notebook can retrieve the public [Vd-Orig sample image from Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vd-Orig.png); its saved run uses the notebook's generated fallback test pattern.
 
 ## Datasets and Models
@@ -15,6 +15,9 @@ This portfolio includes coursework completed by Irene Alex Ramos for educational
 - **Stanford Dogs Dataset:** planned data source for Gnasher Group, available from the [Stanford Dogs project page](http://vision.stanford.edu/aditya86/ImageNetDogs/); the dataset is not stored in this repository.
 - **YOLO11 and SAM 2:** accessed through the [Ultralytics YOLO11 documentation](https://docs.ultralytics.com/models/yolo11/) and Python package. Model weights are downloaded at runtime and are not committed.
 - **PyTorch and Torchvision pretrained weights:** used for instructional experiments and the planned EfficientNet-B0 transfer-learning workflow.
+
+- **SmolVLM:** Lab 08 uses `HuggingFaceTB/SmolVLM-500M-Instruct` and loads `HuggingFaceTB/SmolVLM-256M-Instruct` in its bonus section through Hugging Face Transformers. Weights are downloaded at runtime.
+- **Lab 08 images:** the notebook downloads a sample cat image from the Hugging Face documentation-images dataset, generates its own chart and receipt, and uses locally uploaded personal and product images. Saved notebook outputs are preserved; the separate uploaded image files are not included.
 
 ## Portfolio Policy
 

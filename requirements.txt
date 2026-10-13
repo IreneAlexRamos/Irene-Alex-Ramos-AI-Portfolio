@@ -12,3 +12,5 @@ torchsummary
 torchvision
 tqdm
 ultralytics
+transformers
+accelerate

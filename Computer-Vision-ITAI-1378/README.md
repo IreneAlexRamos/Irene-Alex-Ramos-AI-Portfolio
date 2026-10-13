@@ -2,7 +2,7 @@
 
 This course portfolio follows my progression from image fundamentals to modern computer vision models. It includes all completed assignments supplied for the portfolio, with descriptive file names, original notebook outputs, separate result images, written reflections, and documentation for each project.
 
-Assignments 01 and 02 are written research and reflection artifacts. Assignments 03 through 07 are computational projects with executable notebooks and saved outputs. Assignment 08 is a completed midterm proposal; its future implementation is labeled separately so it is not mistaken for a finished model.
+Assignments 01 and 02 are written research and reflection artifacts. Labs 03 through 08 are computational projects with executable notebooks and saved outputs. The Gnasher Group midterm is a completed proposal; its future implementation is labeled separately so it is not mistaken for a finished model. Its existing folder name is retained to preserve links.
 
 ## Course Topics
 
@@ -12,6 +12,7 @@ Assignments 01 and 02 are written research and reflection artifacts. Assignments
 - SVM and Random Forest classification
 - Neural networks and convolutional neural networks with PyTorch
 - YOLO11 object detection, instance segmentation, and SAM 2
+- Vision Transformers, vision-language models, prompt design, alt text, and reliability audits
 - Model evaluation, overfitting, bias, privacy, and safe deployment
 
 ## Assignment Index
@@ -26,8 +27,9 @@ Assignments 01 and 02 are written research and reflection artifacts. Assignments
 | 05 | [Neural Network Image Classifier](05-Neural-Network-Image-Classifier/) | Notebook + reflection | Dense-network baseline for Chihuahua vs. Muffin |
 | 06 | [CNN: Chihuahua vs. Muffin](06-CNN-Chihuahua-vs-Muffin/) | Notebook + reflection | PyTorch convolution, pooling, training, and evaluation |
 | 07 | [Object Detection and Segmentation](07-Object-Detection-and-Segmentation/) | Notebook | YOLO11, YOLO11-seg, SAM 2, IoU, precision, recall, and mAP |
-| 08 | [Gnasher Group Midterm](08-Gnasher-Group-Midterm/) | Completed proposal | EfficientNet-B0 dog-group classifier blueprint; implementation in progress |
+| Lab 08 | [Vision Transformers and VLMs](08-Vision-Transformers-and-VLMs/) | Notebook + embedded reflections | SmolVLM, image patches, visual questions, chart reading, and reliability auditing |
+| Midterm | [Gnasher Group Midterm](08-Gnasher-Group-Midterm/) | Completed proposal | EfficientNet-B0 dog-group classifier blueprint; implementation in progress |
 
 ## Suggested Review Path
 
-For a quick review, begin with the classical ML notebook, continue to the CNN classifier, and finish with object detection and segmentation. Together they show the clearest progression from hand-designed visual features to learned features and modern pretrained vision models.
+For a quick review, begin with the classical ML notebook, continue to the CNN classifier, then review object detection and segmentation, and finish with Lab 08's vision-language model audit. Together they show the clearest progression from hand-designed visual features to learned features and modern pretrained vision models.

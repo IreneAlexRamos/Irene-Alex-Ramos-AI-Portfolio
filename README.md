@@ -22,6 +22,8 @@ My goal is to build a career that combines AI, computer vision, and eventually r
 | [Classical ML Face Recognition](Computer-Vision-ITAI-1378/04-Classical-ML-Face-Recognition/) | Compared HOG and LBP features with SVM and Random Forest classifiers | SVM + HOG reached 96.3% validation accuracy with the smallest observed generalization gap |
 | [Object Detection and Segmentation](Computer-Vision-ITAI-1378/07-Object-Detection-and-Segmentation/) | Used YOLO11 and SAM 2 for detection and segmentation, then explored evaluation and fine-tuning | COCO8 learning exercise reached 0.844 mAP50 after five epochs |
 
+| [Lab 08: Vision Transformers and VLMs](Computer-Vision-ITAI-1378/08-Vision-Transformers-and-VLMs/) | Used SmolVLM for image questions, accessibility alt text, chart reading, and a product-description audit | Correctly read two chart answers but reversed the April-to-May trend; documented prompt-dependent product descriptions |
+
 > Metrics are reported from the saved notebook outputs. Small classroom datasets are useful for learning, but these results should not be interpreted as production benchmarks.
 
 ## What These Projects Taught Me
@@ -41,9 +43,9 @@ The current portfolio includes the project blueprint and implementation plan. My
 
 - **Programming and workflow:** Python, Jupyter Notebook, Google Colab, Git, GitHub
 - **Machine learning:** supervised learning, feature engineering, train/validation/test splits, cross-validation, overfitting analysis, model evaluation
-- **Computer vision:** image processing, HOG, LBP, CNNs, object detection, instance segmentation
-- **Libraries and frameworks:** PyTorch, Torchvision, OpenCV, NumPy, scikit-learn, scikit-image, Pillow, Matplotlib, Ultralytics
-- **Models and tools:** EfficientNet-B0, YOLO11, SAM 2
+- **Computer vision:** image processing, HOG, LBP, CNNs, object detection, instance segmentation, Vision Transformers, vision-language models
+- **Libraries and frameworks:** PyTorch, Torchvision, OpenCV, NumPy, scikit-learn, scikit-image, Pillow, Matplotlib, Ultralytics, Hugging Face Transformers
+- **Models and tools:** EfficientNet-B0, YOLO11, SAM 2, SmolVLM
 
 ## Coursework
 
