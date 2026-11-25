@@ -56,10 +56,6 @@ The proposed public data source is the [Stanford Dogs Dataset](http://vision.sta
 - [Gnasher-Group-Proposal.pdf](Gnasher-Group-Proposal.pdf)
 - [Gnasher Group project repository](https://github.com/IreneAlexRamos/itai1378-project)
 
-## How to Run
+## Final implementation
 
-This portfolio folder contains the completed proposal, not a runnable model. Open the linked PDF to review the design. Dataset preparation, training, evaluation, and prediction instructions will be added to the separate project repository as each implementation milestone is completed.
-
-## Next Steps
-
-Prepare the label map and balanced subset, train the EfficientNet-B0 baseline, review the confusion matrix and incorrect predictions, then document the measured results without replacing the proposal's original scope.
+This folder preserves the original Tier 1 design. The [Gnasher Group final repository](https://github.com/IreneAlexRamos/itai1378-project) contains the V2 training notebook, saved outputs, paired benchmark and demonstration materials.

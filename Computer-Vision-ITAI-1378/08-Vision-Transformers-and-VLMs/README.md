@@ -20,11 +20,23 @@ The saved outputs show both useful answers and clear limitations:
 
 These are observations from the supplied notebook's saved run, not production benchmarks. The original notebook, answers, and outputs are preserved as uploaded.
 
+## Key Findings
+
+- A plausible chart answer can reverse a trend. Compare answers with the source values.
+- Product descriptions changed with phrasing and sometimes asserted unsupported details. Use human review before publication.
+- Specific prompts helped constrain alt text length. Check factual accuracy separately.
+
+## Data and preprocessing
+
+The notebook downloads a public sample from Hugging Face documentation-images for the patch exercise and generates the sales chart and receipt locally. User-selected images support image questions and the product audit. Pillow loads images and the model processor prepares inputs. The separate personal and product inputs from the original saved run are unavailable here. For a fresh run use your own authorized equivalents, update the file names and compare answers against those inputs.
+
 ## Technologies Used
 
 Python, PyTorch, Hugging Face Transformers, Accelerate, SmolVLM, Pillow, Matplotlib, and Google Colab.
 
 ## Files
+
+- [Exported chart and patch grid](results/) from the saved notebook outputs.
 
 - [L08_Ramos_Irene_Alex_ITAI1378.ipynb](L08_Ramos_Irene_Alex_ITAI1378.ipynb) — submitted lab with saved outputs, audit memo, and reflections.
 - [Open in Google Colab](https://colab.research.google.com/github/IreneAlexRamos/Irene-Alex-Ramos-AI-Portfolio/blob/main/Computer-Vision-ITAI-1378/08-Vision-Transformers-and-VLMs/L08_Ramos_Irene_Alex_ITAI1378.ipynb)

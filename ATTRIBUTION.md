@@ -12,9 +12,9 @@ This portfolio includes coursework completed by Irene Alex Ramos for educational
 
 - **Olivetti Faces:** loaded through [`sklearn.datasets.fetch_olivetti_faces`](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_olivetti_faces.html); the dataset itself is not stored in this repository.
 - **COCO / COCO8 examples:** accessed through the official [Ultralytics COCO8 documentation](https://docs.ultralytics.com/datasets/detect/coco8/) for classroom detection and fine-tuning exercises; the dataset is not stored in this repository.
-- **Stanford Dogs Dataset:** planned data source for Gnasher Group, available from the [Stanford Dogs project page](http://vision.stanford.edu/aditya86/ImageNetDogs/); the dataset is not stored in this repository.
+- **Stanford Dogs Dataset:** data source for the completed Gnasher Group V2 run, available from the [Stanford Dogs project page](http://vision.stanford.edu/aditya86/ImageNetDogs/); the dataset is not stored in this repository.
 - **YOLO11 and SAM 2:** accessed through the [Ultralytics YOLO11 documentation](https://docs.ultralytics.com/models/yolo11/) and Python package. Model weights are downloaded at runtime and are not committed.
-- **PyTorch and Torchvision pretrained weights:** used for instructional experiments and the planned EfficientNet-B0 transfer-learning workflow.
+- **PyTorch and Torchvision pretrained weights:** used for instructional experiments and the Gnasher Group EfficientNet-B0 transfer-learning workflow.
 
 - **SmolVLM:** Lab 08 uses `HuggingFaceTB/SmolVLM-500M-Instruct` and loads `HuggingFaceTB/SmolVLM-256M-Instruct` in its bonus section through Hugging Face Transformers. Weights are downloaded at runtime.
 - **Lab 08 images:** the notebook downloads a sample cat image from the Hugging Face documentation-images dataset, generates its own chart and receipt, and uses locally uploaded personal and product images. Saved notebook outputs are preserved; the separate uploaded image files are not included.

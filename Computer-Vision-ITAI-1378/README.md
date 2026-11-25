@@ -2,7 +2,7 @@
 
 This course portfolio follows my progression from image fundamentals to modern computer vision models. It includes all completed assignments supplied for the portfolio, with descriptive file names, original notebook outputs, separate result images, written reflections, and documentation for each project.
 
-Assignments 01 and 02 are written research and reflection artifacts. Labs 03 through 08 are computational projects with executable notebooks and saved outputs. The Gnasher Group midterm is a completed proposal; its future implementation is labeled separately so it is not mistaken for a finished model. Its existing folder name is retained to preserve links.
+Assignments 01 and 02 are written research and reflection artifacts. Labs 03 through 08 are computational projects with executable notebooks and saved outputs. The Gnasher Group midterm is a completed proposal; the completed final implementation is linked separately. Its existing folder name is retained to preserve links.
 
 ## Course Topics
 
@@ -28,7 +28,8 @@ Assignments 01 and 02 are written research and reflection artifacts. Labs 03 thr
 | 06 | [CNN: Chihuahua vs. Muffin](06-CNN-Chihuahua-vs-Muffin/) | Notebook + reflection | PyTorch convolution, pooling, training, and evaluation |
 | 07 | [Object Detection and Segmentation](07-Object-Detection-and-Segmentation/) | Notebook | YOLO11, YOLO11-seg, SAM 2, IoU, precision, recall, and mAP |
 | Lab 08 | [Vision Transformers and VLMs](08-Vision-Transformers-and-VLMs/) | Notebook + embedded reflections | SmolVLM, image patches, visual questions, chart reading, and reliability auditing |
-| Midterm | [Gnasher Group Midterm](08-Gnasher-Group-Midterm/) | Completed proposal | EfficientNet-B0 dog-group classifier blueprint; implementation in progress |
+| Midterm | [Gnasher Group Midterm](08-Gnasher-Group-Midterm/) | Completed proposal | EfficientNet-B0 dog-group classifier blueprint |
+| Final | [Gnasher Group final implementation](https://github.com/IreneAlexRamos/itai1378-project) | Notebook and saved evaluation | EfficientNet-B0 transfer learning, paired benchmark and failure analysis |
 
 ## Suggested Review Path
 

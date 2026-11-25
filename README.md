@@ -18,6 +18,7 @@ My goal is to build a career that combines AI, computer vision, and eventually r
 
 | Project | What I did | Selected result |
 | --- | --- | --- |
+| [Gnasher Group — ITAI 1378 final](https://github.com/IreneAlexRamos/itai1378-project) | Trained and evaluated EfficientNet-B0 for seven AKC dog groups, preserved a pretrained baseline, and analyzed abstentions | 90.19% V2 top-1 and 89.43% final-decision accuracy on 1,050 images held out from project fine-tuning |
 | [CNN: Chihuahua vs. Muffin](Computer-Vision-ITAI-1378/06-CNN-Chihuahua-vs-Muffin/) | Built and evaluated a PyTorch convolutional neural network on a difficult two-class image task | 90.0% final validation accuracy; 100% peak accuracy on the small validation set |
 | [Classical ML Face Recognition](Computer-Vision-ITAI-1378/04-Classical-ML-Face-Recognition/) | Compared HOG and LBP features with SVM and Random Forest classifiers | SVM + HOG reached 96.3% validation accuracy with the smallest observed generalization gap |
 | [Object Detection and Segmentation](Computer-Vision-ITAI-1378/07-Object-Detection-and-Segmentation/) | Used YOLO11 and SAM 2 for detection and segmentation, then explored evaluation and fine-tuning | COCO8 learning exercise reached 0.844 mAP50 after five epochs |
@@ -32,11 +33,9 @@ My goal is to build a career that combines AI, computer vision, and eventually r
 - **Metrics need context.** Small datasets can be useful for testing a pipeline, but high scores on them do not automatically mean a model is ready for the real world. Learning to question results has become just as important to me as improving them.
 - **Computer vision involves trade-offs.** Detection and segmentation work helped me see how confidence thresholds, recall, precision, speed, and the cost of missed hazards affect real safety decisions.
 
-## Currently Building: Gnasher Group
+## Gnasher Group — Computer Vision Final
 
-Gnasher Group is the project that connects most directly to my veterinary-care background. The goal is to take a dog image and predict its American Kennel Club group using transfer learning. The idea grew from seeing how easily similar-looking breeds can be confused and wanting to explore how computer vision might organize visual information in a useful way.
-
-The current portfolio includes the project blueprint and implementation plan. My next steps are to prepare the dataset, train the first model, evaluate where it struggles, and turn the plan into a working prototype.
+My veterinary-care experience inspired this single-photo AKC dog-group classifier. The final implementation uses a seven-output EfficientNet-B0 trained with transfer learning on Stanford Dogs. The project reports results for a custom test split, compares V2 to the preserved pretrained baseline, and explains where the model struggles. [Final implementation and evidence](https://github.com/IreneAlexRamos/itai1378-project) · [Original Midterm Blueprint](Computer-Vision-ITAI-1378/08-Gnasher-Group-Midterm/)
 
 ## Technical Skills
 
@@ -60,8 +59,8 @@ I completed these notebooks in Google Colab and kept their saved outputs so the 
 
 1. Open a project folder and select its `.ipynb` file.
 2. Download the notebook or open it in Google Colab.
-3. In Colab, select **Runtime → Run all**.
-4. Follow any notebook-specific data instructions in that project's README.
+3. Follow the project README for input files, runtime and installation.
+4. Run the notebook sections in order.
 
 For a local environment, use Python 3.10+ and install the shared dependencies:
 
