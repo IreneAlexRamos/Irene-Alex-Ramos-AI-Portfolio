@@ -29,7 +29,7 @@ Assignments 01 and 02 are written research and reflection artifacts. Labs 03 thr
 | 07 | [Object Detection and Segmentation](07-Object-Detection-and-Segmentation/) | Notebook | YOLO11, YOLO11-seg, SAM 2, IoU, precision, recall, and mAP |
 | Lab 08 | [Vision Transformers and VLMs](08-Vision-Transformers-and-VLMs/) | Notebook + embedded reflections | SmolVLM, image patches, visual questions, chart reading, and reliability auditing |
 | Midterm | [Gnasher Group Midterm](08-Gnasher-Group-Midterm/) | Completed proposal | EfficientNet-B0 dog-group classifier blueprint |
-| Final | [Gnasher Group final implementation](https://github.com/IreneAlexRamos/itai1378-project) | Notebook and saved evaluation | EfficientNet-B0 transfer learning, paired benchmark and failure analysis |
+| Final | [Gnasher Group final implementation](https://github.com/IreneAlexRamos/itai1378-project) | [Notebook](https://github.com/IreneAlexRamos/itai1378-project/blob/main/notebooks/Gnasher_Group_Inference.ipynb), [PDF](https://github.com/IreneAlexRamos/itai1378-project/blob/main/docs/FP_Ramos_Irene_ITAI1378.pdf), [demo](https://drive.google.com/file/d/1uvPSsSBXHVt16BdtcpJZZ5wPZEB4tkhF/view?usp=drive_link) | V2 90.19% top-1 vs. V1 97.14% on 1,050 shared test images; V2 abstained 23 vs. V1 42 |
 
 ## Suggested Review Path
 

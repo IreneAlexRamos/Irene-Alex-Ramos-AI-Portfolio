@@ -1,6 +1,6 @@
 # Gnasher Group: AI Dog Breed Group Finder
 
-**Status:** Completed midterm proposal. Model implementation and measured evaluation are still in progress and are not presented here as finished results.
+**Status:** Completed midterm proposal, preserved as originally submitted. The [completed final implementation](https://github.com/IreneAlexRamos/itai1378-project) and measured evaluation are available separately.
 
 ## Problem Statement
 
